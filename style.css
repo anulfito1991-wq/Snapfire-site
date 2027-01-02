@@ -10,5 +10,9 @@ p + p { margin-top: 10px; }
 ul { padding-left: 20px; } li { margin: 6px 0; }
 strong { color: var(--ink); }
 a { color: var(--ember); }
+.get { margin-top: 24px; }
+.get a { display: inline-block; background: var(--ember); color: var(--bg); font-weight: 800; text-decoration: none; padding: 14px 24px; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%); }
+.get a:hover, .get a:focus-visible { background: var(--ink); }
+.note { font-size: 14px; }
 .plate { background: var(--plate); border: 1px solid var(--line); padding: 18px 20px; margin-top: 22px; clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%); }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; }
